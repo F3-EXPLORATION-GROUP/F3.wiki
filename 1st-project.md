@@ -3,5 +3,8 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 
 ## 1.1 Questions and answer 
                               
-                                                              Table 1: Question and answers    
+                                                              Table 1: Question and answers      
 | SL.NO | QUESTINOS | ANSWERS | OBJECTIVE / FUNCTION / CONSTRAINT |
+|---| ---| ---| ---|
+1 | How old is she sir ? | She is 5 year old | Constraint |
+2 | 
