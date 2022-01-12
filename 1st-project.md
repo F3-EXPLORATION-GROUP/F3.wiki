@@ -23,3 +23,4 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 15| Do you like to add any other functions to your device ? | Does it costs any extra price to add any function | Constraint |  
 16| Does it have any side effect ? | No , sir it does not any side effect | Objective |
 17| Can you show me the demo of the toy ? | Yes , sir i will show it to you | Function | 
+18| When will you give me the product ? | Sir you will get your product after 10 days | Constraint |
