@@ -8,21 +8,21 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 |---| ---| ---| ---|
 1 | How old is she sir ? | She is 5 year old | Constraint |
 2 | Do you prefer soft toy or electronic toy ? | Need a electronic toy | Objective |
-3 | Is this to be made by any preferred material ? | Yes, it must be made by some fiber so that it cannot be broken up after it is thrown | Objective |
+3 | Is this to be made by any preferred material ? | Yes, it must be made by  | Objective |
 4 | What is the capacity of battery in this electronic toy ? | It should be something about 1.5 capacity | Constraint |
 5 | What all size's are there in this toy ? And are they all avaliable in same size ? | No , sir we have one large and one small and a medium size toy | Constraint |
-6 | Is this toy avaliable with wire or wireless ? | Sir , we perfer both wire and wireless | Function |  
+6 | Is this toy avaliable with wire or wireless ? | Sir , we perfer wireless | Function |  
 7 | I will buy the wireless product | Ok , sure sir | Objective 
-8 | Can we use this product by an app ? | Yes , sir it is controlled by an app | Function |  
-9 | What will be the weight of the toy ? | It will be around 300-500 grams | Constraint |
-10| Which colour do you prefer sir ? | My doughter likes pink and red colour | Objective | 
+8 | Can we use this product by an app ? |No , sir this toy cannot be controlled by any app | Function |  
+9 | What will be the weight of the toy ? | It will be around 500-600 grams | Constraint |
+10| Which colour do you prefer sir ? | we will prefer brown or chocolate  | Objective | 
 11 | What type of material is used for making toys ? | If we use good material the price will be high and if we use low material the price will be low | Constraint |
-12| What budget will you prefer for your device sir ? | See to it that it should not cross above 6000 | Constraint | 
-13| What will be the good material price and low material price sir? | For good material the price is 4000-5000 and for low material the price is 1000-2000 | Constraint |
+12| What budget will you prefer for your device sir ? | See to it that it should not cross above 5000 | Constraint | 
+13| What will be the good material price and low material price sir? | For good material the price is 3000-4000 and for low material the price is 1000-2000 | Constraint |
 14| We will buy the good material product . Do you have any discount on the product ? | Yes , sir we have discount | Objective |
 15| How much precent discount will you give me ? | We will give you 15 % discount on the product | Constraint |
-16| What range will you prefer for your device sir ? | It should go up to 10 meters | Constraint |
+16| What range will you prefer for your device sir ? | It should go up to 20-25cm | Constraint |
 17| Do you like to add any other functions to your device ? | Does it costs any extra price to add any function | Constraint |  
 18| Does it have any side effect ? | No , sir it does not any side effect | Objective |
 19| Can you show me the demo of the toy ? | Yes , sir i will show it to you | Function | 
-20| When will you give me the product ? | Sir you will get your product after 10 days | Constraint |
+20| When will you give me the product ? | Sir you will get your product after 5-6 days | Constraint |
