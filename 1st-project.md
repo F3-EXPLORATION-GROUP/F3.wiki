@@ -25,4 +25,8 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 17| Do you like to add any other functions to your device ? | Does it costs any extra price to add any function | Constraint |  
 18| Does it have any side effect ? | No , sir it does not any side effect | Objective |
 19| Can you show me the demo of the toy ? | Yes , sir i will show it to you | Function | 
-20| When will you give me the product ? | Sir you will get your product after 5-6 days | Constraint |
+20| When will you give me the product ? | Sir you will get your product after 5-6 days | Constraint | 
+*****
+## 1.1 Problem Definition: 
+
+To design a semi -automatic ball launcher which can predict it's target .It should be more effective and functions worthy . The device must launch a single ball at some interval of time .It should be able to calculate the distance and velocity through which the ball can surrender into basket.
