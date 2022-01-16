@@ -30,3 +30,21 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 ## 1.1 Problem Definition: 
 
 To design a semi -automatic ball launcher which can predict it's target .It should be more effective and functions worthy . The device must launch a single ball at some interval of time .It should be able to calculate the distance and velocity through which the ball can surrender into basket.
+
+*****
+1.2 Basic Survey and requirement's:
+                                                       Table 2: Observation
+
+|SL.NO| observation | Requirement | 
+|----|----|----|----|
+1| Weight of ball | 
+2|
+3|
+4|
+ 
+******
+1.3 Identifying client's objectives:
+                                                                 Table 3: objective identifying 
+     
+
+       
