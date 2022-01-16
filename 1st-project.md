@@ -80,6 +80,7 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
 
 ****
 1.5 Identifying function
+                                                                 Table 4: Identified functions     
 
 | SL.NO | FUNCTION | 
 |----|----|
