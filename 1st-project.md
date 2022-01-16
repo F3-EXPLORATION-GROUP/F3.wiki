@@ -7,8 +7,8 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 | SL.NO | QUESTIONS | ANSWERS | OBJECTIVE / FUNCTION / CONSTRAINT |
 |---| ---| ---| ---|
 1 | How old is she sir ? | She is 5 year old | Constraint |
-2 | Do you prefer soft toy or electronic toy ? | Need a electronic toy | Objective |
-3 | Is this to be made by any preferred material ? | Yes, it must be made by  | Objective |
+2 | Do you prefer soft toy or electronic toy ? | We Need a electronic toy | Objective |
+3 | Is this to be made by any preferred material ? | Yes, it is made by eco friendly materials   | Objective |
 4 | What is the capacity of battery in this electronic toy ? | It should be something about 1.5 capacity | Constraint |
 5 | What all size's are there in this toy ? And are they all avaliable in same size ? | No , sir we have one large and one small and a medium size toy | Constraint |
 6 | Is this toy avaliable with wire or wireless ? | Sir , we perfer wireless | Function |  
@@ -27,12 +27,12 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 19| Can you show me the demo of the toy ? | Yes , sir i will show it to you | Function | 
 20| When will you give me the product ? | Sir you will get your product after 5-6 days | Constraint | 
 *****
-## 1.1 Problem Definition: 
+###  1.1 Problem Definition: 
 
 To design a semi -automatic ball launcher which can predict it's target .It should be more effective and functions worthy . The device must launch a single ball at some interval of time .It should be able to calculate the distance and velocity through which the ball can surrender into basket.
 
 *****
-1.2 Basic Survey and requirement's:
+## 1.2 Basic Survey and requirement's:
                                                        Table 2: Observation
 
 |SL.NO| observation | Requirement | 
@@ -44,15 +44,50 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
  
 ******
 ## 1.3 Identifying client's objectives:
-                                                                 Table 3: objective identifying 
+                                                                 Table 3: identified objectives        
+
 | SL.NO | OBJECTIVES |
 |---| --- |
-1| Do you prefer soft toy or electronic toy ?|
-2| Is this to be made by any preferred material ?|
-3| I will buy the wireless product |
-4| Which colour do you prefer ? |
-5| We will buy the good material product . Do you have any discount on the product ? |
-6| Does it have any side effect ? |
+1| We need electronic toy |
+2| Yes, it is made by eco friendly materials |
+3| Is this to be made by any preferred materials | 
+4| I will by the wireless product |
+5| which color do you prefer | 
+6| We will by the good material |
+7| Do you have any discount on the product | 
+8| dose it have any side effect |
+
+### Problem definition of objective:
+
+
+****
+1.4 Identifying constraints 
+                                                                 Table 4: Identified constraint       
+| SL.NO | CONSTRAINT |
+1| She is 5 yeras old |
+2| it should be something about 1.5 capacity | 
+3| Sir we have one large one small and medium size | 
+4| It will be around 500-600 gram |
+5| See to it that it should not cross above 5000 |
+6| For good material the is 3000-4000 |
+7| for low material the is 1000-2000 |
+8| We will give you 15 % discount on the product | 
+9| It should be up to 20-25 cm |
+10| sir , you will get your product after 5-6 days | 
+
+### Problem definition of constraint:
+
+
+****
+1.5 Identifying function
+
+| SL.NO | FUCTION | 
+1| We prefer wireless product | 
+2| This toy cannot be controlled by any app |
+3| Sir , i will show demo for you |
+ 
+  
+
 
      
 
