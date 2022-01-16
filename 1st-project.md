@@ -62,7 +62,7 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
 
 
 ****
-1.4 Identifying constraints 
+## 1.4 Identifying constraints 
 
                                                         Table 4: Identified constraint       
 | SL.NO | CONSTRAINT |
