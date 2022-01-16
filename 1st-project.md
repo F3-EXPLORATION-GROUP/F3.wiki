@@ -12,10 +12,10 @@ PN toy industry is intersted in coming up with there new range of toys with a th
 4 | What is the capacity of battery in this electronic toy ? | It should be something about 1.5 capacity | Constraint |
 5 | What all size's are there in this toy ? And are they all avaliable in same size ? | No , sir we have one large and one small and a medium size toy | Constraint |
 6 | Is this toy avaliable with wire or wireless ? | Sir , we perfer wireless | Function |  
-7 | I will buy the wireless product | Ok , sure sir | Objective 
+7 | I will buy the wireless product | Ok , sure sir | Objective | 
 8 | Can we use this product by an app ? |No , sir this toy cannot be controlled by any app | Function |  
 9 | What will be the weight of the toy ? | It will be around 500-600 grams | Constraint |
-10| Which colour do you prefer sir ? | we will prefer brown or chocolate  | Objective | 
+10| Which colour do you prefer ? | We will prefer brown or chocolate  | Objective | 
 11 | What type of material is used for making toys ? | If we use good material the price will be high and if we use low material the price will be low | Constraint |
 12| What budget will you prefer for your device sir ? | See to it that it should not cross above 5000 | Constraint | 
 13| What will be the good material price and low material price sir? | For good material the price is 3000-4000 and for low material the price is 1000-2000 | Constraint |
@@ -36,15 +36,24 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
                                                        Table 2: Observation
 
 |SL.NO| observation | Requirement | 
-|----|----|----|----|
+|----|----|----|
 1| Weight of ball | 
 2|
 3|
 4|
  
 ******
-1.3 Identifying client's objectives:
+## 1.3 Identifying client's objectives:
                                                                  Table 3: objective identifying 
+| SL.NO | OBJECTIVES |
+|---| --- |
+1| Do you prefer soft toy or electronic toy ?|
+2| Is this to be made by any preferred material ?|
+3| I will buy the wireless product |
+4| Which colour do you prefer ? |
+5| We will buy the good material product . Do you have any discount on the product ? |
+6| Does it have any side effect ? |
+
      
 
        
