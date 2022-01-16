@@ -64,6 +64,7 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
 1.4 Identifying constraints 
                                                                  Table 4: Identified constraint       
 | SL.NO | CONSTRAINT |
+|---|---|
 1| She is 5 yeras old |
 2| it should be something about 1.5 capacity | 
 3| Sir we have one large one small and medium size | 
@@ -79,18 +80,15 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
 
 
 ****
-1.5 Identifying function
-                                                                 Table 4: Identified functions     
+
+## 1.5 Identifying function
+
+                                                                 Table 5: Identified functions     
 
 | SL.NO | FUNCTION | 
 |----|----|
 1| We prefer wireless product | 
 2| This toy cannot be controlled by any app |
 3| Sir , i will show demo for you |
- 
-  
 
-
-     
-
-       
+### Problem definition of function: 
