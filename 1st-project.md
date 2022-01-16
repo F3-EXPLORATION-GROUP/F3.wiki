@@ -81,7 +81,8 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
 ****
 1.5 Identifying function
 
-| SL.NO | FUCTION | 
+| SL.NO | FUNCTION | 
+|----|----|
 1| We prefer wireless product | 
 2| This toy cannot be controlled by any app |
 3| Sir , i will show demo for you |
