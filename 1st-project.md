@@ -44,7 +44,8 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
  
 ******
 ## 1.3 Identifying client's objectives:
-                                                                 Table 3: identified objectives        
+
+                                                    Table 3: identified objectives        
 
 | SL.NO | OBJECTIVES |
 |---| --- |
@@ -62,7 +63,7 @@ To design a semi -automatic ball launcher which can predict it's target .It shou
 
 ****
 1.4 Identifying constraints 
-                                                                 Table 4: Identified constraint       
+                                                        Table 4: Identified constraint       
 | SL.NO | CONSTRAINT |
 |---|---|
 1| She is 5 yeras old |
